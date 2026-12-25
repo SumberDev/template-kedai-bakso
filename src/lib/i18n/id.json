@@ -1,0 +1,911 @@
+{
+ "lang": {
+  "short": "ID",
+  "switch": "Ganti bahasa ke English",
+  "id": "Bahasa Indonesia",
+  "en": "English"
+ },
+ "theme": {
+  "toDark": "Aktifkan mode gelap",
+  "toLight": "Aktifkan mode terang",
+  "system": "Ikuti sistem",
+  "light": "Terang",
+  "dark": "Gelap"
+ },
+ "a11y": {
+  "skipToContent": "Lewati ke konten utama",
+  "toggleSidebar": "Buka atau tutup menu samping",
+  "closeMenu": "Tutup menu",
+  "sidebar": "Menu samping",
+  "mainNav": "Navigasi utama",
+  "breadcrumb": "Jejak halaman",
+  "notifications": "Notifikasi"
+ },
+ "nav": {
+  "dashboard": "Beranda",
+  "orders": "Pesanan dan Kasir",
+  "production": "Produksi Pentol",
+  "stock": "Stok Bahan",
+  "frozen": "Pesanan Bakso Beku",
+  "reports": "Laporan Omzet"
+ },
+ "navbar": {
+  "logout": "Keluar",
+  "site": "Lihat website kedai"
+ },
+ "action": {
+  "save": "Simpan",
+  "cancel": "Batal",
+  "close": "Tutup",
+  "edit": "Ubah",
+  "delete": "Hapus",
+  "export": "Ekspor"
+ },
+ "confirm": {
+  "title": "Hapus data ini?",
+  "text": "{name} akan dihapus dari daftar. Tindakan ini tidak bisa dibatalkan."
+ },
+ "toast": {
+  "created": "Data baru ditambahkan.",
+  "updated": "Data diperbarui.",
+  "deleted": "Data dihapus.",
+  "exportStarted": "Ekspor disiapkan (demo)."
+ },
+ "validation": {
+  "required": "Wajib diisi.",
+  "email": "Format email belum benar.",
+  "minPassword": "Minimal {min} karakter.",
+  "agree": "Setujui ketentuan dulu.",
+  "number": "Isi angka yang benar.",
+  "qty": "Jumlah 1 sampai 40.",
+  "name": "Isi nama minimal 3 huruf.",
+  "phone": "Nomor HP diawali 08, contoh 0812-3456-7890."
+ },
+ "form": {
+  "email": "Email",
+  "password": "Kata sandi",
+  "showPassword": "Tampilkan kata sandi",
+  "hidePassword": "Sembunyikan kata sandi",
+  "fullName": "Nama lengkap",
+  "businessName": "Nama usaha",
+  "phone": "Nomor telepon",
+  "address": "Alamat"
+ },
+ "table": {
+  "search": "Cari...",
+  "empty": "Tidak ada data yang cocok.",
+  "showing": "Menampilkan {from}-{to} dari {total}",
+  "prev": "Halaman sebelumnya",
+  "next": "Halaman berikutnya",
+  "pagination": "Navigasi halaman tabel",
+  "actions": "Aksi"
+ },
+ "common": {
+  "kg": "{n} kg",
+  "jt": "{n} jt",
+  "allStatus": "Semua status",
+  "allKinds": "Semua jenis",
+  "allPay": "Semua pembayaran",
+  "filterStatus": "Saring menurut status",
+  "filterKind": "Saring menurut jenis",
+  "filterPay": "Saring menurut pembayaran",
+  "none": "Belum ada"
+ },
+ "status": {
+  "queued": "Antre",
+  "cooking": "Diracik",
+  "served": "Tersaji",
+  "paid": "Lunas",
+  "cancelled": "Batal",
+  "ok": "Aman",
+  "warn": "Menipis",
+  "low": "Kritis",
+  "out": "Habis",
+  "dp": "DP",
+  "unpaid": "Belum bayar",
+  "packing": "Dikemas",
+  "shipped": "Dikirim",
+  "delivered": "Sampai",
+  "ground": "Digiling",
+  "boiled": "Direbus",
+  "chilled": "Didinginkan",
+  "frozen": "Beku"
+ },
+ "payment": {
+  "tunai": "Tunai",
+  "qris": "QRIS",
+  "transfer": "Transfer"
+ },
+ "noodle": {
+  "mie": "Mie",
+  "bihun": "Bihun",
+  "kwetiau": "Kwetiau",
+  "campur": "Campur"
+ },
+ "kind": {
+  "halus": "Halus",
+  "urat": "Urat",
+  "telur": "Telur",
+  "campur": "Campur"
+ },
+ "orders": {
+  "add": "Tambah pesanan",
+  "edit": "Ubah pesanan",
+  "tetelan": "tetelan",
+  "col": {
+   "id": "No.",
+   "table": "Meja",
+   "items": "Pesanan",
+   "noodle": "Mie",
+   "total": "Total",
+   "payment": "Bayar",
+   "status": "Status",
+   "time": "Waktu"
+  },
+  "type": {
+   "dine": "Makan di tempat",
+   "takeaway": "Bungkus"
+  },
+  "sum": {
+   "queue": "Status pesanan",
+   "revenue": "Nilai pesanan",
+   "type": "Tempat atau bungkus"
+  },
+  "f": {
+   "bowl": "Mangkuk",
+   "qty": "Jumlah",
+   "table": "Meja",
+   "type": "Jenis",
+   "noodle": "Mie atau bihun",
+   "payment": "Pembayaran",
+   "status": "Status",
+   "tetelan": "Tambah tetelan"
+  }
+ },
+ "production": {
+  "add": "Tambah batch",
+  "edit": "Ubah batch",
+  "col": {
+   "id": "Batch",
+   "date": "Tanggal",
+   "kind": "Jenis",
+   "beef": "Daging sapi",
+   "pieces": "Butir",
+   "sold": "Terjual",
+   "frozen": "Sisa beku",
+   "status": "Tahap"
+  },
+  "sum": {
+   "beef": "Daging terpakai 7 hari",
+   "pieces": "Butir hari ini",
+   "today": "{kg} kg daging",
+   "frozen": "Sisa beku (butir)"
+  },
+  "f": {
+   "beef": "Daging sapi (kg)"
+  }
+ },
+ "stock": {
+  "add": "Tambah bahan",
+  "edit": "Ubah bahan",
+  "col": {
+   "name": "Bahan",
+   "qty": "Stok",
+   "min": "Batas minimum",
+   "price": "Harga satuan",
+   "supplier": "Pemasok",
+   "restock": "Masuk terakhir",
+   "status": "Status"
+  },
+  "sum": {
+   "state": "Kondisi stok",
+   "tight": "Paling tipis (% dari minimum)",
+   "worth": "Nilai stok",
+   "items": "{n} bahan tercatat"
+  },
+  "f": {
+   "unit": "Satuan"
+  }
+ },
+ "frozen": {
+  "add": "Tambah pesanan beku",
+  "edit": "Ubah pesanan beku",
+  "col": {
+   "id": "No.",
+   "customer": "Pemesan",
+   "kind": "Jenis",
+   "kg": "Berat",
+   "total": "Total",
+   "ship": "Kirim",
+   "pay": "Bayar",
+   "flow": "Kirim"
+  },
+  "buyer": {
+   "reseller": "Reseller",
+   "home": "Rumah tangga"
+  },
+  "sum": {
+   "kg": "Kilo per jenis",
+   "pay": "Status bayar",
+   "flow": "Status kirim",
+   "unpaid": "Belum lunas"
+  }
+ },
+ "reports": {
+  "col": {
+   "date": "Tanggal",
+   "bowls": "Mangkuk",
+   "revenue": "Omzet",
+   "cost": "Biaya bahan",
+   "cpb": "Biaya per mangkuk",
+   "margin": "Margin",
+   "top": "Terlaris"
+  },
+  "sum": {
+   "revenue": "Omzet 30 hari",
+   "bowls": "Mangkuk terjual",
+   "perDay": "{n} per hari",
+   "margin": "Margin kotor",
+   "cpb": "Biaya per mangkuk"
+  },
+  "vsPrev": "dari periode lalu",
+  "thisPeriod": "30 hari ini",
+  "lastPeriod": "30 hari sebelumnya",
+  "chart": {
+   "revenue": "Omzet harian",
+   "top": "Varian terlaris",
+   "weekend": "Akhir pekan dan hari kerja"
+  },
+  "days": "hari",
+  "weekendLabel": "Akhir pekan",
+  "weekdayLabel": "Hari kerja"
+ },
+ "dash": {
+  "weekdays": [
+   "Min",
+   "Sen",
+   "Sel",
+   "Rab",
+   "Kam",
+   "Jum",
+   "Sab"
+  ],
+  "k": {
+   "bowls": "Mangkuk hari ini",
+   "revenue": "Omzet hari ini",
+   "left": "Sisa pentol",
+   "vsYest": "dari kemarin",
+   "leftNote": "butir, cukup sampai 20.00"
+  },
+  "s": {
+   "bowls": "Mangkuk",
+   "extras": "Tambahan",
+   "drinks": "Minuman"
+  },
+  "state": {
+   "done": "Selesai",
+   "now": "Berjalan",
+   "next": "Menunggu",
+   "late": "Terlambat"
+  },
+  "sources": [
+   "Lewat depan kedai",
+   "Langganan",
+   "Ojek online",
+   "Media sosial",
+   "Telepon"
+  ],
+  "c": {
+   "capacity": "Kapasitas pentol",
+   "capLabel": "mangkuk dari 300",
+   "pay": "Metode bayar",
+   "payCenter": "transaksi",
+   "week": "Omzet 7 hari",
+   "source": "Sumber pelanggan",
+   "heat": "Jam sibuk",
+   "heatUnit": "mangkuk"
+  },
+  "agendaTitle": "Agenda hari ini",
+  "agendaItems": [
+   {
+    "time": "04.30",
+    "text": "Panci kaldu dinyalakan",
+    "state": "done"
+   },
+   {
+    "time": "06.00",
+    "text": "Giling pentol halus 18 kg",
+    "state": "done"
+   },
+   {
+    "time": "07.30",
+    "text": "Giling pentol urat 12 kg",
+    "state": "done"
+   },
+   {
+    "time": "09.00",
+    "text": "Kedai buka",
+    "state": "done"
+   },
+   {
+    "time": "10.30",
+    "text": "Antar bakso beku BKU-027",
+    "state": "done"
+   },
+   {
+    "time": "12.00",
+    "text": "Jam makan siang, 4 kasir aktif",
+    "state": "now"
+   },
+   {
+    "time": "14.00",
+    "text": "Terima tulang kaldu dari pemasok",
+    "state": "next"
+   },
+   {
+    "time": "15.30",
+    "text": "Rebus pentol batch sore",
+    "state": "next"
+   },
+   {
+    "time": "17.30",
+    "text": "Tambah sambal dan kerupuk",
+    "state": "late"
+   },
+   {
+    "time": "18.00",
+    "text": "Jam makan malam",
+    "state": "next"
+   },
+   {
+    "time": "21.00",
+    "text": "Tutup, hitung kas",
+    "state": "next"
+   }
+  ]
+ },
+ "auth": {
+  "demoNote": "Panel admin contoh, data bersifat demo.",
+  "backToSite": "Kembali ke website",
+  "preview": {
+   "label": "Pratinjau panel kasir",
+   "title": "Antrean dapur",
+   "live": "langsung"
+  },
+  "login": {
+   "title": "Masuk panel kedai",
+   "subtitle": "Untuk pemilik dan staf Bakso Pak Seno.",
+   "remember": "Ingat saya",
+   "forgot": "Lupa kata sandi?",
+   "submit": "Masuk",
+   "noAccount": "Belum punya akun staf?",
+   "register": "Daftar",
+   "success": "Berhasil masuk (demo)."
+  },
+  "register": {
+   "title": "Daftar staf",
+   "subtitle": "Buat akun untuk kasir atau dapur.",
+   "agree": "Saya setuju dengan ketentuan kedai.",
+   "haveAccount": "Sudah punya akun?",
+   "login": "Masuk",
+   "passwordHint": "Minimal 8 karakter.",
+   "submit": "Buat akun",
+   "success": "Akun dibuat (demo)."
+  },
+  "forgot": {
+   "title": "Lupa kata sandi",
+   "subtitle": "Masukkan email, kami kirim tautan untuk mengatur ulang.",
+   "submit": "Kirim tautan",
+   "back": "Kembali ke halaman masuk",
+   "sentTitle": "Cek email Anda",
+   "sentText": "Jika {email} terdaftar, tautan pengaturan ulang sudah dikirim (demo)."
+  }
+ },
+ "error": {
+  "notFound": "Halaman tidak ditemukan",
+  "description": "Alamat ini tidak ada di kedai kami.",
+  "home": "Ke beranda website"
+ },
+ "brand": {
+  "name": "Bakso Pak Seno",
+  "tagline": "Bakso sapi kuah kaldu tulang, sejak 1989."
+ },
+ "meta": {
+  "description": "Bakso Pak Seno, kedai bakso sapi di Laweyan, Solo. Menu dan harga, bakso beku per kilo, jam buka, lokasi, dan kartu pesanan."
+ },
+ "site": {
+  "meta": {
+   "title": "Kedai bakso sapi di Laweyan, Solo"
+  },
+  "nav": {
+   "menu": "Menu",
+   "bedah": "Isi mangkuk",
+   "galeri": "Galeri",
+   "beku": "Bakso beku",
+   "ulasan": "Ulasan",
+   "lokasi": "Lokasi",
+   "order": "Pesan",
+   "login": "Masuk staf",
+   "openMenu": "Buka menu",
+   "mobile": "Navigasi situs"
+  },
+  "hero": {
+   "strip1": "Katalog pesanan no. 24, halaman 1 dari 9",
+   "strip2": "Laweyan, Solo, sejak 1989",
+   "h1a": "Bakso Pak Seno:",
+   "h1b": "kedai bakso sapi",
+   "h1c": "di Laweyan, Solo.",
+   "lead": "Pentol digiling tiap pagi, kuah kaldu tulang diangkat sebelum buka. Makan di tempat, dibungkus, atau bawa pulang bakso beku per kilo.",
+   "cta1": "Isi kartu pesanan",
+   "cta2": "Lihat daftar menu",
+   "visual": "Kartu pesanan bakso di papan jepit kasir",
+   "note1": "centang mangkukmu di sini",
+   "note2": "stempel lunas dari kasir",
+   "spec": [
+    {
+     "k": "Buka",
+     "v": "Tiap hari, 09.00 sampai 21.00"
+    },
+    {
+     "k": "Alamat",
+     "v": "Jl. Dr. Rajiman No. 27"
+    },
+    {
+     "k": "Telepon",
+     "v": "0812-7700-0127"
+    },
+    {
+     "k": "Catatan",
+     "v": "Habis ya tutup"
+    }
+   ],
+   "card": {
+    "brand": "Bakso Pak Seno",
+    "title": "Kartu pesanan",
+    "no": "No. 0427, Meja 7",
+    "date": "Sab, 26 Des 2026",
+    "colCode": "Kode",
+    "colItem": "Pesanan",
+    "colPrice": "Harga",
+    "rows": [
+     {
+      "code": "BS-01",
+      "name": "Bakso Halus",
+      "price": "Rp 18.000",
+      "on": false
+     },
+     {
+      "code": "BS-02",
+      "name": "Bakso Urat",
+      "price": "Rp 22.000",
+      "on": true
+     },
+     {
+      "code": "BS-03",
+      "name": "Bakso Telur",
+      "price": "Rp 24.000",
+      "on": false
+     },
+     {
+      "code": "BS-04",
+      "name": "Bakso Komplit",
+      "price": "Rp 28.000",
+      "on": true
+     },
+     {
+      "code": "TB-01",
+      "name": "Tetelan tambahan",
+      "price": "Rp 8.000",
+      "on": true
+     },
+     {
+      "code": "MN-01",
+      "name": "Es teh manis",
+      "price": "Rp 5.000",
+      "on": true
+     }
+    ],
+    "note": "Catatan",
+    "noteValue": "bihun, pedas sedang",
+    "total": "Total",
+    "totalValue": "Rp 63.000",
+    "stamp": "Lunas"
+   }
+  },
+  "bedah": {
+   "page": "Halaman 2, gambar potongan",
+   "title1": "Enam bagian dalam",
+   "title2": "satu mangkuk.",
+   "alt": "Gambar potongan semangkuk bakso: mangkuk, kuah, mie, pentol, tetelan, dan taburan terpisah ke atas",
+   "lead": "Gulir pelan, mangkuknya kami bongkar. Nomor di gambar sama dengan nomor di daftar.",
+   "caption": "Bagian semangkuk bakso",
+   "colNo": "No",
+   "colPart": "Bagian",
+   "colSpec": "Spesifikasi",
+   "parts": [
+    {
+     "name": "Mangkuk keramik",
+     "spec": "Muat 450 ml, dipanaskan dulu supaya kuah tidak cepat dingin.",
+     "short": "Muat 450 ml, dipanaskan dulu"
+    },
+    {
+     "name": "Kuah kaldu tulang",
+     "spec": "Tulang sandung sapi direbus dari 04.30, bumbu bawang putih dan merica saja.",
+     "short": "Tulang sapi, direbus sejak 04.30"
+    },
+    {
+     "name": "Mie atau bihun",
+     "spec": "Mie kuning, bihun, kwetiau, atau campur. Ganti jenis tidak dikenai biaya.",
+     "short": "Mie, bihun, atau kwetiau"
+    },
+    {
+     "name": "Pentol sapi",
+     "spec": "Daging has dan sandung lamur digiling pagi, tapioka secukupnya. Lima butir per mangkuk.",
+     "short": "Lima butir per mangkuk"
+    },
+    {
+     "name": "Tetelan",
+     "spec": "Direbus empat jam sampai lembut. Tambahan Rp 8.000.",
+     "short": "Direbus empat jam"
+    },
+    {
+     "name": "Taburan",
+     "spec": "Bawang goreng buatan sendiri, seledri, dan sawi hijau segar.",
+     "short": "Bawang goreng dan seledri"
+    }
+   ]
+  },
+  "menu": {
+   "page": "Halaman 3, daftar part dan harga",
+   "title1": "Daftar menu,",
+   "title2": "lengkap dengan kode.",
+   "tablist": "Kategori menu",
+   "foot": "Pentol digiling untuk sekitar 300 mangkuk sehari. Kalau sudah habis, kedai tutup lebih awal.",
+   "fig1": "Gbr. 3",
+   "cap1": "BS-03 Bakso Telur dengan mie kuning.",
+   "alt1": "Semangkuk bakso telur dengan mie kuning di atas talenan kayu",
+   "fig2": "Gbr. 4",
+   "cap2": "Bakso dan bihun, ditaburi bawang goreng.",
+   "alt2": "Bakso dengan bihun, selada, dan bawang goreng dalam mangkuk putih",
+   "tabs": [
+    {
+     "name": "Mangkuk",
+     "items": [
+      {
+       "code": "BS-01",
+       "name": "Bakso Halus",
+       "price": "Rp 18.000",
+       "desc": "Lima pentol halus yang lembut, tepung tapioka secukupnya."
+      },
+      {
+       "code": "BS-02",
+       "name": "Bakso Urat",
+       "price": "Rp 22.000",
+       "desc": "Pentol berurat sapi yang kenyal, ada serat kecil di dalamnya."
+      },
+      {
+       "code": "BS-03",
+       "name": "Bakso Telur",
+       "price": "Rp 24.000",
+       "desc": "Satu pentol besar berisi telur rebus utuh, ditemani tiga pentol halus."
+      },
+      {
+       "code": "BS-04",
+       "name": "Bakso Komplit",
+       "price": "Rp 28.000",
+       "desc": "Halus, urat, tahu bakso, pangsit goreng, dan separuh telur."
+      },
+      {
+       "code": "BS-05",
+       "name": "Bakso Tetelan",
+       "price": "Rp 30.000",
+       "desc": "Pentol urat dan tetelan lembut yang direbus empat jam."
+      }
+     ]
+    },
+    {
+     "name": "Tambahan",
+     "items": [
+      {
+       "code": "TB-01",
+       "name": "Tetelan tambahan",
+       "price": "Rp 8.000",
+       "desc": "Semangkuk kecil, kuah dipisah."
+      },
+      {
+       "code": "TB-02",
+       "name": "Ganti mie atau bihun",
+       "price": "Gratis",
+       "desc": "Mie kuning, bihun, kwetiau, atau campur."
+      },
+      {
+       "code": "TB-03",
+       "name": "Pentol goreng isi 5",
+       "price": "Rp 10.000",
+       "desc": "Digoreng saat dipesan, dengan sambal kecap."
+      },
+      {
+       "code": "TB-04",
+       "name": "Tahu bakso",
+       "price": "Rp 3.000",
+       "desc": "Per buah, isi pentol halus."
+      },
+      {
+       "code": "TB-05",
+       "name": "Kerupuk putih",
+       "price": "Rp 2.000",
+       "desc": "Satu bungkus kecil."
+      },
+      {
+       "code": "TB-06",
+       "name": "Sambal rawit ulek",
+       "price": "Gratis",
+       "desc": "Ambil sendiri di meja, ulek tiap jam."
+      }
+     ]
+    },
+    {
+     "name": "Minuman",
+     "items": [
+      {
+       "code": "MN-01",
+       "name": "Es teh manis",
+       "price": "Rp 5.000",
+       "desc": "Teh tubruk dengan gula batu."
+      },
+      {
+       "code": "MN-02",
+       "name": "Teh panas",
+       "price": "Rp 4.000",
+       "desc": "Manis atau tawar."
+      },
+      {
+       "code": "MN-03",
+       "name": "Es jeruk peras",
+       "price": "Rp 8.000",
+       "desc": "Jeruk peras dari pesanan, bukan sirop."
+      },
+      {
+       "code": "MN-04",
+       "name": "Air mineral",
+       "price": "Rp 4.000",
+       "desc": "Botol 600 ml."
+      }
+     ]
+    }
+   ]
+  },
+  "story": {
+   "page": "Halaman 4, riwayat kedai",
+   "title": "Dari gerobak ke kedai",
+   "ka": "Gerobak pertama",
+   "va": "1989, depan Pasar Kleco",
+   "kb": "Pindah ke kedai",
+   "vb": "2003, Jl. Dr. Rajiman",
+   "kc": "Generasi kedua",
+   "vc": "Sejak 2019, dipegang Mbak Sekar",
+   "p1": "Pak Seno mulai berjualan dengan gerobak dorong dan satu panci kaldu. Resepnya sederhana: daging sapi segar, tapioka seperlunya, dan kuah yang tidak dikasih penyedap berlebihan. Pelanggan pertamanya tukang becak yang pulang subuh.",
+   "p2": "Sekarang kedainya punya dua puluh dua kursi dan dapur yang bisa dilihat dari meja. Anak perempuannya, Sekar, memegang kasir dan timbangan daging. Panci kaldunya masih yang tertua, dan masih dinyalakan pukul 04.30.",
+   "quote": "Pentol itu urusan tangan, bukan mesin.",
+   "by": "Pak Seno, pemilik",
+   "fig": "Gbr. 5",
+   "cap": "Panci kaldu, dinyalakan 04.30.",
+   "alt": "Panci besar berisi kaldu yang diaduk dengan sendok kayu"
+  },
+  "gallery": {
+   "page": "Halaman 5, lorong bingkai",
+   "title1": "Jalan ke dapur,",
+   "title2": "bingkai demi bingkai.",
+   "hint": "Gulir untuk maju",
+   "frames": [
+    {
+     "no": "Gbr. 6",
+     "title": "Kuah pagi",
+     "text": "Panci kaldu mendidih sebelum pintu dibuka.",
+     "alt": "Panci kaldu yang diaduk dengan sendok kayu"
+    },
+    {
+     "no": "Gbr. 7",
+     "title": "Gerobak 1989",
+     "text": "Gerobak dorong pertama, sekarang jadi hiasan di dapur.",
+     "alt": "Ilustrasi gerobak bakso dengan atap merah dan roda dua"
+    },
+    {
+     "no": "Gbr. 8",
+     "title": "Pentol halus",
+     "text": "Digiling pagi, dibentuk dengan tangan.",
+     "alt": "Ilustrasi mangkuk berisi pentol halus dan sendok sayur"
+    },
+    {
+     "no": "Gbr. 9",
+     "title": "Bakso beku",
+     "text": "Kemasan vakum satu kilo, siap masuk freezer.",
+     "alt": "Ilustrasi kantong vakum berisi pentol beku berlabel 1 kg"
+    },
+    {
+     "no": "Gbr. 10",
+     "title": "Sambal ulek",
+     "text": "Cabai rawit diulek tiap jam di cobek batu.",
+     "alt": "Ilustrasi cobek batu berisi sambal merah"
+    },
+    {
+     "no": "Gbr. 11",
+     "title": "Bakso telur",
+     "text": "Telur rebus utuh di dalam pentol sapi.",
+     "alt": "Bakso telur dalam mangkuk merah di atas talenan"
+    }
+   ]
+  },
+  "frozen": {
+   "page": "Halaman 6, bakso beku",
+   "title1": "Bawa pulang,",
+   "title2": "hitung per kilo.",
+   "lead": "Pentol yang sama dengan di mangkuk, dibekukan dalam kemasan vakum satu kilo. Cukup rebus di kuah sendiri sepuluh menit.",
+   "fig": "Gbr. 12",
+   "cap": "Kemasan vakum satu kilo.",
+   "alt": "Ilustrasi kantong vakum berisi pentol beku berlabel 1 kg",
+   "calc": "Hitung pesananmu",
+   "kindLabel": "Jenis bakso beku",
+   "kinds": [
+    {
+     "code": "BKU-01",
+     "name": "Halus",
+     "price": "Rp 85.000 per kg"
+    },
+    {
+     "code": "BKU-02",
+     "name": "Urat",
+     "price": "Rp 95.000 per kg"
+    },
+    {
+     "code": "BKU-03",
+     "name": "Campur",
+     "price": "Rp 90.000 per kg"
+    }
+   ],
+   "less": "Kurangi satu kilo",
+   "more": "Tambah satu kilo",
+   "pieces": "Sekitar {n} butir",
+   "total": "Perkiraan total",
+   "reseller": "Harga reseller berlaku, diskon 8 persen.",
+   "hint": "Mulai 5 kg dapat harga reseller.",
+   "cta": "Pesan lewat kartu",
+   "facts": [
+    "Tahan 2 bulan di freezer, minus 18 derajat.",
+    "Dikirim dalam boks gabus ke Solo Raya.",
+    "Tanpa boraks dan tanpa formalin.",
+    "Antar luar kota lewat ekspedisi dingin."
+   ],
+   "packCode": "BKU-02"
+  },
+  "reviews": {
+   "page": "Halaman 7, catatan pelanggan",
+   "title1": "Ditempel di dinding",
+   "title2": "dekat kasir.",
+   "items": [
+    {
+     "quote": "Kuahnya bening tapi dalam. Saya selalu pesan bihun, pentol urat, habis tak bersisa.",
+     "who": "Bu Rina Wulandari",
+     "meta": "Guru SD, langganan sejak 2011"
+    },
+    {
+     "quote": "Jam 8 malam masih kebagian. Hari Minggu jam 2 siang sudah habis, jadi saya datang pagi.",
+     "who": "Mas Teguh Prasetyo",
+     "meta": "Pengemudi ojek, makan di tempat"
+    },
+    {
+     "quote": "Bakso beku 5 kg buat warung saya sampai belum cair, kemasannya rapi.",
+     "who": "Bu Ayu Handayani",
+     "meta": "Pemilik warung, Sukoharjo"
+    },
+    {
+     "quote": "Anak saya tidak suka sayur, tapi sawinya habis karena kuahnya.",
+     "who": "Pak Hadi Susanto",
+     "meta": "Pegawai bank, bungkus tiap Jumat"
+    }
+   ]
+  },
+  "faq": {
+   "page": "Halaman 8, catatan kaki",
+   "title": "Yang sering ditanyakan",
+   "items": [
+    {
+     "q": "Apakah dagingnya halal?",
+     "a": "Sapi dipotong di RPH Jebres oleh juru sembelih muslim, diantar ke dapur kami sebelum subuh."
+    },
+    {
+     "q": "Bisa pesan meja untuk rombongan?",
+     "a": "Bisa untuk 6 sampai 22 orang. Isi kartu pesanan di bawah atau telepon, minimal sehari sebelumnya."
+    },
+    {
+     "q": "Pakai pengawet atau boraks?",
+     "a": "Tidak. Pentol hanya dari daging sapi, tapioka, bawang putih, merica, dan garam. Kami uji dengan tes kit tiap bulan."
+    },
+    {
+     "q": "Berapa lama bakso beku tahan?",
+     "a": "Dua bulan di freezer rumah. Setelah dicairkan, habiskan dalam sehari."
+    },
+    {
+     "q": "Bisa bayar pakai QRIS?",
+     "a": "Bisa, selain tunai. Untuk bakso beku juga bisa transfer."
+    },
+    {
+     "q": "Ada parkir?",
+     "a": "Ada, muat sekitar enam motor dan dua mobil di depan kedai."
+    }
+   ]
+  },
+  "visit": {
+   "page": "Halaman 9, lokasi dan kartu pesanan",
+   "title1": "Datang, atau isi",
+   "title2": "kartunya dulu.",
+   "mapAlt": "Peta sederhana: kedai di Jl. Dr. Rajiman dekat Pasar Kleco",
+   "mapMarket": "Pasar Kleco",
+   "mapStreet": "Jl. Dr. Rajiman",
+   "mapCross": "Perempatan Kleco",
+   "mapPin": "Bakso Pak Seno",
+   "address": "Jl. Dr. Rajiman No. 27, Laweyan, Surakarta",
+   "phone": "Telepon 0812-7700-0127",
+   "parking": "Parkir di depan kedai. 200 meter dari Pasar Kleco.",
+   "hoursTitle": "Jam buka",
+   "hours": [
+    {
+     "d": "Senin sampai Jumat",
+     "h": "09.00 sampai 21.00"
+    },
+    {
+     "d": "Sabtu dan Minggu",
+     "h": "08.00 sampai 21.00"
+    },
+    {
+     "d": "Hari besar",
+     "h": "10.00 sampai 18.00"
+    }
+   ],
+   "formNo": "Kartu pesanan no. 0428",
+   "formTitle": "Isi kartu pesanan",
+   "demo": "contoh demo",
+   "steps": [
+    {
+     "k": "Kolom A",
+     "v": "Tulis nama dan nomor HP."
+    },
+    {
+     "k": "Kolom B",
+     "v": "Pilih jenis pesanan, hari, dan jam."
+    },
+    {
+     "k": "Kolom C",
+     "v": "Kami telepon untuk memastikan meja atau bungkusan."
+    }
+   ],
+   "fName": "Nama",
+   "fPhone": "Nomor HP",
+   "phoneEx": "0812-0000-0000",
+   "fKind": "Jenis pesanan",
+   "kindDine": "Makan di tempat",
+   "kindTake": "Bungkus",
+   "kindFrozen": "Bakso beku",
+   "fQty": "Jumlah orang atau kilo",
+   "fDate": "Tanggal",
+   "fTime": "Jam",
+   "fNote": "Catatan",
+   "noteEx": "Tanpa seledri, sambal dipisah",
+   "submit": "Kirim kartu",
+   "small": "Contoh demo, tidak ada data yang dikirim.",
+   "sent": "Kartu pesanan terkirim (demo).",
+   "doneTitle": "Kartu diterima",
+   "doneText": "Terima kasih, {name}. Pesanan untuk {qty} pada {date} pukul {time} sudah kami catat. Kami telepon untuk konfirmasi.",
+   "doneOk": "Oke"
+  },
+  "footer": {
+   "visit": "Kunjungi",
+   "hours": "Buka tiap hari, habis ya tutup.",
+   "social": "Ikuti kami",
+   "ig": "Instagram @baksopakseno",
+   "wa": "WhatsApp 0812-7700-0127",
+   "copy": "© 1989 sampai 2026 Bakso Pak Seno.",
+   "credit": "Template oleh SumberDev"
+  }
+ }
+}

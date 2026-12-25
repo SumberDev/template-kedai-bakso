@@ -1,0 +1,911 @@
+{
+ "lang": {
+  "short": "EN",
+  "switch": "Switch language to Indonesian",
+  "id": "Indonesian",
+  "en": "English"
+ },
+ "theme": {
+  "toDark": "Switch to dark mode",
+  "toLight": "Switch to light mode",
+  "system": "Follow system",
+  "light": "Light",
+  "dark": "Dark"
+ },
+ "a11y": {
+  "skipToContent": "Skip to main content",
+  "toggleSidebar": "Open or close the side menu",
+  "closeMenu": "Close menu",
+  "sidebar": "Side menu",
+  "mainNav": "Main navigation",
+  "breadcrumb": "Breadcrumb",
+  "notifications": "Notifications"
+ },
+ "nav": {
+  "dashboard": "Overview",
+  "orders": "Orders and Till",
+  "production": "Meatball Production",
+  "stock": "Ingredient Stock",
+  "frozen": "Frozen Orders",
+  "reports": "Revenue Report"
+ },
+ "navbar": {
+  "logout": "Log out",
+  "site": "View the shop website"
+ },
+ "action": {
+  "save": "Save",
+  "cancel": "Cancel",
+  "close": "Close",
+  "edit": "Edit",
+  "delete": "Delete",
+  "export": "Export"
+ },
+ "confirm": {
+  "title": "Delete this record?",
+  "text": "{name} will be removed from the list. This cannot be undone."
+ },
+ "toast": {
+  "created": "New record added.",
+  "updated": "Record updated.",
+  "deleted": "Record deleted.",
+  "exportStarted": "Export is being prepared (demo)."
+ },
+ "validation": {
+  "required": "Required.",
+  "email": "That email does not look right.",
+  "minPassword": "At least {min} characters.",
+  "agree": "Please accept the terms first.",
+  "number": "Enter a valid number.",
+  "qty": "Quantity 1 to 40.",
+  "name": "Enter a name of at least 3 letters.",
+  "phone": "Phone starts with 08, e.g. 0812-3456-7890."
+ },
+ "form": {
+  "email": "Email",
+  "password": "Password",
+  "showPassword": "Show password",
+  "hidePassword": "Hide password",
+  "fullName": "Full name",
+  "businessName": "Business name",
+  "phone": "Phone number",
+  "address": "Address"
+ },
+ "table": {
+  "search": "Search...",
+  "empty": "No matching records.",
+  "showing": "Showing {from}-{to} of {total}",
+  "prev": "Previous page",
+  "next": "Next page",
+  "pagination": "Table pagination",
+  "actions": "Actions"
+ },
+ "common": {
+  "kg": "{n} kg",
+  "jt": "{n} jt",
+  "allStatus": "All statuses",
+  "allKinds": "All kinds",
+  "allPay": "All payments",
+  "filterStatus": "Filter by status",
+  "filterKind": "Filter by kind",
+  "filterPay": "Filter by payment",
+  "none": "None yet"
+ },
+ "status": {
+  "queued": "Queued",
+  "cooking": "Cooking",
+  "served": "Served",
+  "paid": "Paid",
+  "cancelled": "Cancelled",
+  "ok": "OK",
+  "warn": "Running low",
+  "low": "Critical",
+  "out": "Out",
+  "dp": "Deposit",
+  "unpaid": "Unpaid",
+  "packing": "Packing",
+  "shipped": "Shipped",
+  "delivered": "Delivered",
+  "ground": "Ground",
+  "boiled": "Boiled",
+  "chilled": "Chilled",
+  "frozen": "Frozen"
+ },
+ "payment": {
+  "tunai": "Cash",
+  "qris": "QRIS",
+  "transfer": "Transfer"
+ },
+ "noodle": {
+  "mie": "Noodles",
+  "bihun": "Vermicelli",
+  "kwetiau": "Flat noodles",
+  "campur": "Mixed"
+ },
+ "kind": {
+  "halus": "Smooth",
+  "urat": "Sinew",
+  "telur": "Egg",
+  "campur": "Mixed"
+ },
+ "orders": {
+  "add": "Add order",
+  "edit": "Edit order",
+  "tetelan": "trimmings",
+  "col": {
+   "id": "No.",
+   "table": "Table",
+   "items": "Order",
+   "noodle": "Noodles",
+   "total": "Total",
+   "payment": "Payment",
+   "status": "Status",
+   "time": "Time"
+  },
+  "type": {
+   "dine": "Eat in",
+   "takeaway": "Take away"
+  },
+  "sum": {
+   "queue": "Order status",
+   "revenue": "Order value",
+   "type": "Eat in or take away"
+  },
+  "f": {
+   "bowl": "Bowl",
+   "qty": "Quantity",
+   "table": "Table",
+   "type": "Type",
+   "noodle": "Noodles",
+   "payment": "Payment",
+   "status": "Status",
+   "tetelan": "Add trimmings"
+  }
+ },
+ "production": {
+  "add": "Add batch",
+  "edit": "Edit batch",
+  "col": {
+   "id": "Batch",
+   "date": "Date",
+   "kind": "Kind",
+   "beef": "Beef",
+   "pieces": "Pieces",
+   "sold": "Sold",
+   "frozen": "Frozen left",
+   "status": "Stage"
+  },
+  "sum": {
+   "beef": "Beef used, 7 days",
+   "pieces": "Pieces today",
+   "today": "{kg} kg of beef",
+   "frozen": "Frozen left (pieces)"
+  },
+  "f": {
+   "beef": "Beef (kg)"
+  }
+ },
+ "stock": {
+  "add": "Add ingredient",
+  "edit": "Edit ingredient",
+  "col": {
+   "name": "Ingredient",
+   "qty": "Stock",
+   "min": "Minimum",
+   "price": "Unit price",
+   "supplier": "Supplier",
+   "restock": "Last restock",
+   "status": "Status"
+  },
+  "sum": {
+   "state": "Stock state",
+   "tight": "Tightest (% of minimum)",
+   "worth": "Stock value",
+   "items": "{n} items tracked"
+  },
+  "f": {
+   "unit": "Unit"
+  }
+ },
+ "frozen": {
+  "add": "Add frozen order",
+  "edit": "Edit frozen order",
+  "col": {
+   "id": "No.",
+   "customer": "Customer",
+   "kind": "Kind",
+   "kg": "Weight",
+   "total": "Total",
+   "ship": "Ship date",
+   "pay": "Payment",
+   "flow": "Delivery"
+  },
+  "buyer": {
+   "reseller": "Reseller",
+   "home": "Household"
+  },
+  "sum": {
+   "kg": "Kilos per kind",
+   "pay": "Payment status",
+   "flow": "Delivery status",
+   "unpaid": "Outstanding"
+  }
+ },
+ "reports": {
+  "col": {
+   "date": "Date",
+   "bowls": "Bowls",
+   "revenue": "Revenue",
+   "cost": "Ingredient cost",
+   "cpb": "Cost per bowl",
+   "margin": "Margin",
+   "top": "Top seller"
+  },
+  "sum": {
+   "revenue": "Revenue, 30 days",
+   "bowls": "Bowls sold",
+   "perDay": "{n} per day",
+   "margin": "Gross margin",
+   "cpb": "Cost per bowl"
+  },
+  "vsPrev": "vs previous period",
+  "thisPeriod": "Last 30 days",
+  "lastPeriod": "Previous 30 days",
+  "chart": {
+   "revenue": "Daily revenue",
+   "top": "Top variants",
+   "weekend": "Weekend and weekdays"
+  },
+  "days": "days",
+  "weekendLabel": "Weekend",
+  "weekdayLabel": "Weekdays"
+ },
+ "dash": {
+  "weekdays": [
+   "Sun",
+   "Mon",
+   "Tue",
+   "Wed",
+   "Thu",
+   "Fri",
+   "Sat"
+  ],
+  "k": {
+   "bowls": "Bowls today",
+   "revenue": "Revenue today",
+   "left": "Meatballs left",
+   "vsYest": "vs yesterday",
+   "leftNote": "pieces, enough until 20.00"
+  },
+  "s": {
+   "bowls": "Bowls",
+   "extras": "Extras",
+   "drinks": "Drinks"
+  },
+  "state": {
+   "done": "Done",
+   "now": "Now",
+   "next": "Next",
+   "late": "Late"
+  },
+  "sources": [
+   "Walk-in",
+   "Regulars",
+   "Delivery apps",
+   "Social media",
+   "Phone"
+  ],
+  "c": {
+   "capacity": "Meatball capacity",
+   "capLabel": "bowls of 300",
+   "pay": "Payment method",
+   "payCenter": "transactions",
+   "week": "Revenue, 7 days",
+   "source": "Customer source",
+   "heat": "Busy hours",
+   "heatUnit": "bowls"
+  },
+  "agendaTitle": "Today",
+  "agendaItems": [
+   {
+    "time": "04.30",
+    "text": "Stock pot lit",
+    "state": "done"
+   },
+   {
+    "time": "06.00",
+    "text": "Grind 18 kg smooth meatballs",
+    "state": "done"
+   },
+   {
+    "time": "07.30",
+    "text": "Grind 12 kg sinew meatballs",
+    "state": "done"
+   },
+   {
+    "time": "09.00",
+    "text": "Shop opens",
+    "state": "done"
+   },
+   {
+    "time": "10.30",
+    "text": "Deliver frozen order BKU-027",
+    "state": "done"
+   },
+   {
+    "time": "12.00",
+    "text": "Lunch rush, 4 tills open",
+    "state": "now"
+   },
+   {
+    "time": "14.00",
+    "text": "Receive bone delivery",
+    "state": "next"
+   },
+   {
+    "time": "15.30",
+    "text": "Boil the afternoon batch",
+    "state": "next"
+   },
+   {
+    "time": "17.30",
+    "text": "Refill sambal and crackers",
+    "state": "late"
+   },
+   {
+    "time": "18.00",
+    "text": "Dinner rush",
+    "state": "next"
+   },
+   {
+    "time": "21.00",
+    "text": "Close, count the till",
+    "state": "next"
+   }
+  ]
+ },
+ "auth": {
+  "demoNote": "Sample admin panel, all data is demo.",
+  "backToSite": "Back to the website",
+  "preview": {
+   "label": "Till panel preview",
+   "title": "Kitchen queue",
+   "live": "live"
+  },
+  "login": {
+   "title": "Shop panel login",
+   "subtitle": "For Bakso Pak Seno owner and staff.",
+   "remember": "Remember me",
+   "forgot": "Forgot password?",
+   "submit": "Log in",
+   "noAccount": "No staff account yet?",
+   "register": "Register",
+   "success": "Logged in (demo)."
+  },
+  "register": {
+   "title": "Staff sign-up",
+   "subtitle": "Create an account for till or kitchen.",
+   "agree": "I agree to the shop terms.",
+   "haveAccount": "Already have an account?",
+   "login": "Log in",
+   "passwordHint": "At least 8 characters.",
+   "submit": "Create account",
+   "success": "Account created (demo)."
+  },
+  "forgot": {
+   "title": "Forgot password",
+   "subtitle": "Enter your email and we send a reset link.",
+   "submit": "Send link",
+   "back": "Back to login",
+   "sentTitle": "Check your email",
+   "sentText": "If {email} is registered, a reset link has been sent (demo)."
+  }
+ },
+ "error": {
+  "notFound": "Page not found",
+  "description": "This address is not in our shop.",
+  "home": "To the website"
+ },
+ "brand": {
+  "name": "Bakso Pak Seno",
+  "tagline": "Beef meatball soup on bone broth, since 1989."
+ },
+ "meta": {
+  "description": "Bakso Pak Seno, a beef meatball soup shop in Laweyan, Solo. Menu and prices, frozen meatballs by the kilo, opening hours, location and an order card."
+ },
+ "site": {
+  "meta": {
+   "title": "Beef meatball soup shop in Laweyan, Solo"
+  },
+  "nav": {
+   "menu": "Menu",
+   "bedah": "Inside the bowl",
+   "galeri": "Gallery",
+   "beku": "Frozen",
+   "ulasan": "Reviews",
+   "lokasi": "Visit",
+   "order": "Order",
+   "login": "Staff login",
+   "openMenu": "Open menu",
+   "mobile": "Site navigation"
+  },
+  "hero": {
+   "strip1": "Order catalogue no. 24, page 1 of 9",
+   "strip2": "Laweyan, Solo, since 1989",
+   "h1a": "Bakso Pak Seno:",
+   "h1b": "a beef meatball shop",
+   "h1c": "in Laweyan, Solo.",
+   "lead": "Meatballs ground every morning, bone broth simmered before we open. Eat in, take away, or bring home frozen meatballs by the kilo.",
+   "cta1": "Fill in the order card",
+   "cta2": "See the menu",
+   "visual": "A meatball order card on the cashier clipboard",
+   "note1": "tick your bowl here",
+   "note2": "paid stamp from the cashier",
+   "spec": [
+    {
+     "k": "Open",
+     "v": "Daily, 09.00 to 21.00"
+    },
+    {
+     "k": "Address",
+     "v": "Jl. Dr. Rajiman No. 27"
+    },
+    {
+     "k": "Phone",
+     "v": "0812-7700-0127"
+    },
+    {
+     "k": "Note",
+     "v": "When it runs out, we close"
+    }
+   ],
+   "card": {
+    "brand": "Bakso Pak Seno",
+    "title": "Order card",
+    "no": "No. 0427, Table 7",
+    "date": "Sat, 26 Dec 2026",
+    "colCode": "Code",
+    "colItem": "Item",
+    "colPrice": "Price",
+    "rows": [
+     {
+      "code": "BS-01",
+      "name": "Bakso Halus",
+      "price": "Rp 18.000",
+      "on": false
+     },
+     {
+      "code": "BS-02",
+      "name": "Bakso Urat",
+      "price": "Rp 22.000",
+      "on": true
+     },
+     {
+      "code": "BS-03",
+      "name": "Bakso Telur",
+      "price": "Rp 24.000",
+      "on": false
+     },
+     {
+      "code": "BS-04",
+      "name": "Bakso Komplit",
+      "price": "Rp 28.000",
+      "on": true
+     },
+     {
+      "code": "TB-01",
+      "name": "Extra beef trimmings",
+      "price": "Rp 8.000",
+      "on": true
+     },
+     {
+      "code": "MN-01",
+      "name": "Iced sweet tea",
+      "price": "Rp 5.000",
+      "on": true
+     }
+    ],
+    "note": "Note",
+    "noteValue": "rice noodles, medium spicy",
+    "total": "Total",
+    "totalValue": "Rp 63.000",
+    "stamp": "Paid"
+   }
+  },
+  "bedah": {
+   "page": "Page 2, exploded view",
+   "title1": "Six parts in",
+   "title2": "one bowl.",
+   "alt": "Exploded drawing of a bowl of meatball soup: bowl, broth, noodles, meatballs, trimmings and toppings lifted apart",
+   "lead": "Scroll slowly and we take the bowl apart. Numbers in the drawing match the list.",
+   "caption": "Parts of a bowl of meatball soup",
+   "colNo": "No",
+   "colPart": "Part",
+   "colSpec": "Specification",
+   "parts": [
+    {
+     "name": "Ceramic bowl",
+     "spec": "Holds 450 ml, pre-warmed so the broth stays hot.",
+     "short": "450 ml, pre-warmed"
+    },
+    {
+     "name": "Bone broth",
+     "spec": "Beef shank bones simmered from 04.30, seasoned with garlic and pepper only.",
+     "short": "Beef bones, simmered from 04.30"
+    },
+    {
+     "name": "Noodles",
+     "spec": "Yellow noodles, rice vermicelli, flat rice noodles or a mix. Swapping is free.",
+     "short": "Noodles, vermicelli or flat"
+    },
+    {
+     "name": "Beef meatballs",
+     "spec": "Sirloin and shank ground in the morning with just enough tapioca. Five per bowl.",
+     "short": "Five per bowl"
+    },
+    {
+     "name": "Beef trimmings",
+     "spec": "Simmered four hours until tender. Extra Rp 8.000.",
+     "short": "Simmered four hours"
+    },
+    {
+     "name": "Toppings",
+     "spec": "House-fried shallots, celery leaf and fresh mustard greens.",
+     "short": "Fried shallots and celery"
+    }
+   ]
+  },
+  "menu": {
+   "page": "Page 3, parts and price list",
+   "title1": "The menu,",
+   "title2": "with part numbers.",
+   "tablist": "Menu categories",
+   "foot": "We grind for about 300 bowls a day. When it is gone, the shop closes early.",
+   "fig1": "Fig. 3",
+   "cap1": "BS-03 egg meatball bowl with yellow noodles.",
+   "alt1": "A bowl of egg meatballs with yellow noodles on a wooden board",
+   "fig2": "Fig. 4",
+   "cap2": "Meatballs and vermicelli, topped with fried shallots.",
+   "alt2": "Meatballs with vermicelli, lettuce and fried shallots in a white bowl",
+   "tabs": [
+    {
+     "name": "Bowls",
+     "items": [
+      {
+       "code": "BS-01",
+       "name": "Bakso Halus",
+       "price": "Rp 18.000",
+       "desc": "Five smooth, tender meatballs with just enough tapioca."
+      },
+      {
+       "code": "BS-02",
+       "name": "Bakso Urat",
+       "price": "Rp 22.000",
+       "desc": "Chewy meatballs with beef sinew, tiny fibres inside."
+      },
+      {
+       "code": "BS-03",
+       "name": "Bakso Telur",
+       "price": "Rp 24.000",
+       "desc": "One big meatball around a whole boiled egg, with three smooth ones."
+      },
+      {
+       "code": "BS-04",
+       "name": "Bakso Komplit",
+       "price": "Rp 28.000",
+       "desc": "Smooth, sinew, stuffed tofu, fried wonton and half an egg."
+      },
+      {
+       "code": "BS-05",
+       "name": "Bakso Tetelan",
+       "price": "Rp 30.000",
+       "desc": "Sinew meatballs and trimmings simmered for four hours."
+      }
+     ]
+    },
+    {
+     "name": "Extras",
+     "items": [
+      {
+       "code": "TB-01",
+       "name": "Extra trimmings",
+       "price": "Rp 8.000",
+       "desc": "A small bowl, broth on the side."
+      },
+      {
+       "code": "TB-02",
+       "name": "Swap noodles",
+       "price": "Free",
+       "desc": "Yellow noodles, vermicelli, flat noodles or a mix."
+      },
+      {
+       "code": "TB-03",
+       "name": "Fried meatballs, 5",
+       "price": "Rp 10.000",
+       "desc": "Fried to order, with sweet chili dip."
+      },
+      {
+       "code": "TB-04",
+       "name": "Stuffed tofu",
+       "price": "Rp 3.000",
+       "desc": "Each, filled with smooth meatball mix."
+      },
+      {
+       "code": "TB-05",
+       "name": "White crackers",
+       "price": "Rp 2.000",
+       "desc": "One small bag."
+      },
+      {
+       "code": "TB-06",
+       "name": "Pounded chili sambal",
+       "price": "Free",
+       "desc": "Help yourself at the table, pounded hourly."
+      }
+     ]
+    },
+    {
+     "name": "Drinks",
+     "items": [
+      {
+       "code": "MN-01",
+       "name": "Iced sweet tea",
+       "price": "Rp 5.000",
+       "desc": "Strong brewed tea with rock sugar."
+      },
+      {
+       "code": "MN-02",
+       "name": "Hot tea",
+       "price": "Rp 4.000",
+       "desc": "Sweet or plain."
+      },
+      {
+       "code": "MN-03",
+       "name": "Fresh orange ice",
+       "price": "Rp 8.000",
+       "desc": "Squeezed to order, not syrup."
+      },
+      {
+       "code": "MN-04",
+       "name": "Bottled water",
+       "price": "Rp 4.000",
+       "desc": "600 ml bottle."
+      }
+     ]
+    }
+   ]
+  },
+  "story": {
+   "page": "Page 4, shop history",
+   "title": "From cart to shop",
+   "ka": "First cart",
+   "va": "1989, in front of Kleco market",
+   "kb": "Moved into the shop",
+   "vb": "2003, Jl. Dr. Rajiman",
+   "kc": "Second generation",
+   "vc": "Since 2019, run by Sekar",
+   "p1": "Pak Seno started with a push cart and a single stock pot. The recipe was plain: fresh beef, only as much tapioca as needed, and a broth without heavy seasoning. His first regulars were pedicab drivers heading home at dawn.",
+   "p2": "Today the shop has twenty-two seats and a kitchen you can see from the tables. His daughter Sekar handles the till and the meat scale. The oldest stock pot is still in use, lit at 04.30.",
+   "quote": "Meatballs are a job for hands, not machines.",
+   "by": "Pak Seno, owner",
+   "fig": "Fig. 5",
+   "cap": "The stock pot, lit at 04.30.",
+   "alt": "A large pot of broth being stirred with a wooden spoon"
+  },
+  "gallery": {
+   "page": "Page 5, frame tunnel",
+   "title1": "Walk to the kitchen,",
+   "title2": "frame by frame.",
+   "hint": "Scroll to move forward",
+   "frames": [
+    {
+     "no": "Fig. 6",
+     "title": "Morning broth",
+     "text": "The stock pot boiling before the doors open.",
+     "alt": "Stock pot stirred with a wooden spoon"
+    },
+    {
+     "no": "Fig. 7",
+     "title": "Cart, 1989",
+     "text": "The first push cart, now kitchen decoration.",
+     "alt": "Illustration of a meatball cart with a red roof and two wheels"
+    },
+    {
+     "no": "Fig. 8",
+     "title": "Smooth meatballs",
+     "text": "Ground in the morning, shaped by hand.",
+     "alt": "Illustration of a bowl of smooth meatballs with a ladle"
+    },
+    {
+     "no": "Fig. 9",
+     "title": "Frozen pack",
+     "text": "One-kilo vacuum pack, ready for the freezer.",
+     "alt": "Illustration of a vacuum bag of frozen meatballs labelled 1 kg"
+    },
+    {
+     "no": "Fig. 10",
+     "title": "Pounded sambal",
+     "text": "Bird's eye chilies pounded hourly in a stone mortar.",
+     "alt": "Illustration of a stone mortar with red sambal"
+    },
+    {
+     "no": "Fig. 11",
+     "title": "Egg meatballs",
+     "text": "A whole boiled egg inside a beef meatball.",
+     "alt": "Egg meatballs in a red bowl on a board"
+    }
+   ]
+  },
+  "frozen": {
+   "page": "Page 6, frozen meatballs",
+   "title1": "Take it home,",
+   "title2": "priced by the kilo.",
+   "lead": "The same meatballs as in the bowl, frozen in one-kilo vacuum packs. Simmer in your own broth for ten minutes.",
+   "fig": "Fig. 12",
+   "cap": "One-kilo vacuum pack.",
+   "alt": "Illustration of a vacuum bag of frozen meatballs labelled 1 kg",
+   "calc": "Work out your order",
+   "kindLabel": "Frozen meatball type",
+   "kinds": [
+    {
+     "code": "BKU-01",
+     "name": "Smooth",
+     "price": "Rp 85,000 per kg"
+    },
+    {
+     "code": "BKU-02",
+     "name": "Sinew",
+     "price": "Rp 95,000 per kg"
+    },
+    {
+     "code": "BKU-03",
+     "name": "Mixed",
+     "price": "Rp 90,000 per kg"
+    }
+   ],
+   "less": "One kilo less",
+   "more": "One kilo more",
+   "pieces": "About {n} pieces",
+   "total": "Estimated total",
+   "reseller": "Reseller price applies, 8 percent off.",
+   "hint": "From 5 kg you get the reseller price.",
+   "cta": "Order with the card",
+   "facts": [
+    "Keeps 2 months in the freezer at minus 18 degrees.",
+    "Delivered in foam boxes around Solo.",
+    "No borax and no formalin.",
+    "Out of town via cold-chain courier."
+   ],
+   "packCode": "BKU-02"
+  },
+  "reviews": {
+   "page": "Page 7, customer notes",
+   "title1": "Stuck on the wall",
+   "title2": "by the till.",
+   "items": [
+    {
+     "quote": "The broth is clear but deep. I always order vermicelli and sinew meatballs and finish it all.",
+     "who": "Bu Rina Wulandari",
+     "meta": "Primary teacher, regular since 2011"
+    },
+    {
+     "quote": "At 8 pm there is still some. On Sunday at 2 pm it is gone, so I come in the morning.",
+     "who": "Mas Teguh Prasetyo",
+     "meta": "Motorbike taxi driver, eats in"
+    },
+    {
+     "quote": "Five kilos of frozen meatballs for my stall arrived still frozen, neatly packed.",
+     "who": "Bu Ayu Handayani",
+     "meta": "Stall owner, Sukoharjo"
+    },
+    {
+     "quote": "My son dislikes vegetables but finishes the greens because of the broth.",
+     "who": "Pak Hadi Susanto",
+     "meta": "Bank clerk, takes away every Friday"
+    }
+   ]
+  },
+  "faq": {
+   "page": "Page 8, footnotes",
+   "title": "Often asked",
+   "items": [
+    {
+     "q": "Is the meat halal?",
+     "a": "Cattle are slaughtered at the Jebres abattoir by Muslim slaughtermen and delivered to our kitchen before dawn."
+    },
+    {
+     "q": "Can I book a table for a group?",
+     "a": "Yes, for 6 to 22 people. Fill in the card below or call at least a day ahead."
+    },
+    {
+     "q": "Any preservatives or borax?",
+     "a": "No. The meatballs are only beef, tapioca, garlic, pepper and salt. We test with a kit every month."
+    },
+    {
+     "q": "How long do frozen meatballs keep?",
+     "a": "Two months in a home freezer. Once thawed, finish within a day."
+    },
+    {
+     "q": "Do you take QRIS?",
+     "a": "Yes, besides cash. Frozen orders can also be paid by transfer."
+    },
+    {
+     "q": "Is there parking?",
+     "a": "Yes, room for about six motorbikes and two cars in front."
+    }
+   ]
+  },
+  "visit": {
+   "page": "Page 9, location and order card",
+   "title1": "Come by, or fill in",
+   "title2": "the card first.",
+   "mapAlt": "Simple map: the shop on Jl. Dr. Rajiman near Kleco market",
+   "mapMarket": "Kleco market",
+   "mapStreet": "Jl. Dr. Rajiman",
+   "mapCross": "Kleco crossing",
+   "mapPin": "Bakso Pak Seno",
+   "address": "Jl. Dr. Rajiman No. 27, Laweyan, Surakarta",
+   "phone": "Phone 0812-7700-0127",
+   "parking": "Parking in front. 200 metres from Kleco market.",
+   "hoursTitle": "Opening hours",
+   "hours": [
+    {
+     "d": "Monday to Friday",
+     "h": "09.00 to 21.00"
+    },
+    {
+     "d": "Saturday and Sunday",
+     "h": "08.00 to 21.00"
+    },
+    {
+     "d": "Public holidays",
+     "h": "10.00 to 18.00"
+    }
+   ],
+   "formNo": "Order card no. 0428",
+   "formTitle": "Fill in the order card",
+   "demo": "demo only",
+   "steps": [
+    {
+     "k": "Box A",
+     "v": "Write your name and phone."
+    },
+    {
+     "k": "Box B",
+     "v": "Pick the order type, day and time."
+    },
+    {
+     "k": "Box C",
+     "v": "We call back to confirm your table or pack."
+    }
+   ],
+   "fName": "Name",
+   "fPhone": "Phone",
+   "phoneEx": "0812-0000-0000",
+   "fKind": "Order type",
+   "kindDine": "Eat in",
+   "kindTake": "Take away",
+   "kindFrozen": "Frozen meatballs",
+   "fQty": "People or kilos",
+   "fDate": "Date",
+   "fTime": "Time",
+   "fNote": "Note",
+   "noteEx": "No celery, sambal on the side",
+   "submit": "Send card",
+   "small": "Demo only, nothing is sent.",
+   "sent": "Order card sent (demo).",
+   "doneTitle": "Card received",
+   "doneText": "Thank you, {name}. Your order for {qty} on {date} at {time} is noted. We will call to confirm.",
+   "doneOk": "OK"
+  },
+  "footer": {
+   "visit": "Visit",
+   "hours": "Open daily, closed when sold out.",
+   "social": "Follow us",
+   "ig": "Instagram @baksopakseno",
+   "wa": "WhatsApp 0812-7700-0127",
+   "copy": "© 1989 to 2026 Bakso Pak Seno.",
+   "credit": "Template by SumberDev"
+  }
+ }
+}

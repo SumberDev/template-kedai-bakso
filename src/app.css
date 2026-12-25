@@ -1,0 +1,374 @@
+/*
+ * Token desain. SATU-SATUNYA tempat mengganti warna & font template.
+ * Konsep: katalog suku cadang semangkuk bakso. Bingkai tebal, bayangan keras, grid 12 kolom terlihat.
+ * Semua hue primer/aksen/status berada di 25 sampai 185 (tidak ada biru/ungu).
+ */
+@import 'tailwindcss';
+
+/* Font self-hosted, hanya woff2 subset latin + latin-ext. */
+@font-face {
+	font-family: 'DM Serif Display';
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: url('/fonts/dm-serif-display-latin-400-normal.woff2') format('woff2');
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+	font-family: 'DM Serif Display';
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: url('/fonts/dm-serif-display-latin-ext-400-normal.woff2') format('woff2');
+	unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+	font-family: 'DM Serif Display';
+	font-style: italic;
+	font-weight: 400;
+	font-display: swap;
+	src: url('/fonts/dm-serif-display-latin-400-italic.woff2') format('woff2');
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+	font-family: 'DM Serif Display';
+	font-style: italic;
+	font-weight: 400;
+	font-display: swap;
+	src: url('/fonts/dm-serif-display-latin-ext-400-italic.woff2') format('woff2');
+	unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+	font-family: 'Karla Variable';
+	font-style: normal;
+	font-weight: 200 800;
+	font-display: swap;
+	src: url('/fonts/karla-latin-wght-normal.woff2') format('woff2-variations');
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+	font-family: 'Karla Variable';
+	font-style: normal;
+	font-weight: 200 800;
+	font-display: swap;
+	src: url('/fonts/karla-latin-ext-wght-normal.woff2') format('woff2-variations');
+	unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+	font-family: 'Serif Fallback';
+	src: local('Georgia'), local('Times New Roman');
+	size-adjust: 94%;
+	ascent-override: 96%;
+	descent-override: 24%;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+/* Aktif saat sidebar desktop diciutkan (atribut dipasang di <html> oleh theme-init.js & store ui). Pakai bersama lg: */
+@custom-variant sidebar-collapsed (&:where([data-sidebar='collapsed'] *));
+
+@theme {
+	--font-sans: 'Karla Variable', ui-sans-serif, system-ui, sans-serif;
+	--font-display: 'DM Serif Display', 'Serif Fallback', Georgia, serif;
+	--font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+	/* Primer: cokelat kopi (hue 50) */
+	--color-primary-50: oklch(0.97 0.012 70);
+	--color-primary-100: oklch(0.93 0.025 68);
+	--color-primary-200: oklch(0.86 0.045 64);
+	--color-primary-300: oklch(0.76 0.065 60);
+	--color-primary-400: oklch(0.66 0.075 56);
+	--color-primary-500: oklch(0.55 0.07 52);
+	--color-primary-600: oklch(0.48 0.065 51);
+	--color-primary-700: oklch(0.42 0.06 50);
+	--color-primary-800: oklch(0.35 0.05 50);
+	--color-primary-900: oklch(0.28 0.04 50);
+	--color-primary-950: oklch(0.2 0.03 50);
+
+	/* Aksen: kunyit (hue 75) */
+	--color-accent-50: oklch(0.98 0.03 88);
+	--color-accent-100: oklch(0.96 0.065 87);
+	--color-accent-200: oklch(0.93 0.1 84);
+	--color-accent-300: oklch(0.88 0.125 80);
+	--color-accent-400: oklch(0.83 0.13 77);
+	--color-accent-500: oklch(0.78 0.12 75);
+	--color-accent-600: oklch(0.68 0.12 68);
+	--color-accent-700: oklch(0.57 0.11 62);
+	--color-accent-800: oklch(0.47 0.09 58);
+	--color-accent-900: oklch(0.38 0.07 55);
+	--color-accent-950: oklch(0.27 0.05 52);
+
+	--radius-card: 10px;
+	--shadow-hard: 4px 4px 0 0 var(--ink);
+	--shadow-hard-sm: 2px 2px 0 0 var(--ink);
+	--shadow-hard-lg: 7px 7px 0 0 var(--ink);
+}
+
+/* Warna semantik: berubah otomatis di mode gelap. */
+:root {
+	--page: oklch(0.9 0.075 86);
+	--surface: oklch(0.975 0.022 92);
+	--surface-2: oklch(0.89 0.04 86);
+	--line: oklch(0.78 0.045 80);
+	--ink: oklch(0.24 0.035 50);
+	--grid: oklch(0.24 0.035 50 / 0.13);
+	--fg: oklch(0.22 0.035 50);
+	--muted: oklch(0.42 0.035 55);
+	--primary: var(--color-primary-700);
+	--primary-fg: oklch(0.975 0.022 92);
+	--primary-soft: oklch(0.88 0.06 80);
+	--primary-soft-fg: oklch(0.3 0.045 50);
+	--accent: var(--color-accent-500);
+	--accent-fg: oklch(0.24 0.035 50);
+	--ring: oklch(0.5 0.1 55);
+	--ok: oklch(0.45 0.1 150);
+	--ok-soft: oklch(0.9 0.07 145);
+	--warn: oklch(0.5 0.11 70);
+	--warn-soft: oklch(0.91 0.09 90);
+	--bad: oklch(0.5 0.17 28);
+	--bad-soft: oklch(0.89 0.07 30);
+	--info: oklch(0.45 0.08 185);
+	--info-soft: oklch(0.9 0.05 185);
+	--c1: oklch(0.42 0.06 50);
+	--c2: oklch(0.78 0.12 75);
+	--c3: oklch(0.55 0.17 30);
+	--c4: oklch(0.55 0.1 145);
+	--c5: oklch(0.7 0.04 70);
+	--chart-grid: oklch(0.24 0.035 50 / 0.16);
+	--side: oklch(0.36 0.06 48);
+	--side-fg: oklch(0.96 0.025 88);
+	--side-dim: oklch(0.82 0.04 80);
+	--side-line: oklch(0.96 0.025 88 / 0.22);
+	--paper: oklch(0.975 0.022 92);
+}
+
+.dark {
+	--page: oklch(0.16 0.012 55);
+	--surface: oklch(0.2 0.015 55);
+	--surface-2: oklch(0.26 0.018 55);
+	--line: oklch(0.34 0.022 60);
+	--ink: oklch(0.82 0.05 82);
+	--grid: oklch(0.9 0.04 85 / 0.09);
+	--fg: oklch(0.95 0.02 88);
+	--muted: oklch(0.74 0.035 78);
+	--primary: var(--color-accent-500);
+	--primary-fg: oklch(0.2 0.03 55);
+	--primary-soft: oklch(0.31 0.045 62);
+	--primary-soft-fg: oklch(0.9 0.06 82);
+	--accent: oklch(0.8 0.125 77);
+	--accent-fg: oklch(0.2 0.03 55);
+	--ring: oklch(0.8 0.12 78);
+	--ok: oklch(0.78 0.12 150);
+	--ok-soft: oklch(0.3 0.06 150);
+	--warn: oklch(0.84 0.12 85);
+	--warn-soft: oklch(0.33 0.07 85);
+	--bad: oklch(0.74 0.14 30);
+	--bad-soft: oklch(0.32 0.08 30);
+	--info: oklch(0.8 0.08 185);
+	--info-soft: oklch(0.3 0.05 185);
+	--c1: oklch(0.8 0.125 77);
+	--c2: oklch(0.66 0.13 40);
+	--c3: oklch(0.72 0.1 148);
+	--c4: oklch(0.88 0.04 88);
+	--c5: oklch(0.52 0.04 70);
+	--chart-grid: oklch(0.9 0.04 85 / 0.14);
+	--side: oklch(0.13 0.012 55);
+	--side-fg: oklch(0.95 0.02 88);
+	--side-dim: oklch(0.76 0.035 78);
+	--side-line: oklch(0.95 0.02 88 / 0.2);
+	--paper: oklch(0.96 0.03 90);
+}
+
+@theme inline {
+	--color-page: var(--page);
+	--color-surface: var(--surface);
+	--color-surface-2: var(--surface-2);
+	--color-line: var(--line);
+	--color-ink: var(--ink);
+	--color-fg: var(--fg);
+	--color-muted: var(--muted);
+	--color-primary: var(--primary);
+	--color-primary-fg: var(--primary-fg);
+	--color-primary-soft: var(--primary-soft);
+	--color-primary-soft-fg: var(--primary-soft-fg);
+	--color-accent: var(--accent);
+	--color-accent-fg: var(--accent-fg);
+	--color-ring: var(--ring);
+	--color-ok: var(--ok);
+	--color-ok-soft: var(--ok-soft);
+	--color-warn: var(--warn);
+	--color-warn-soft: var(--warn-soft);
+	--color-bad: var(--bad);
+	--color-bad-soft: var(--bad-soft);
+	--color-info: var(--info);
+	--color-info-soft: var(--info-soft);
+	--color-side: var(--side);
+	--color-side-fg: var(--side-fg);
+	--color-side-dim: var(--side-dim);
+	--color-paper: var(--paper);
+}
+
+@layer base {
+	html {
+		-webkit-text-size-adjust: 100%;
+		text-rendering: optimizeLegibility;
+		scroll-padding-top: 5rem;
+	}
+	body {
+		@apply bg-page font-sans text-fg antialiased;
+		font-feature-settings: 'kern', 'liga';
+	}
+	h1,
+	h2,
+	h3 {
+		font-family: var(--font-display);
+		font-weight: 400;
+		letter-spacing: -0.01em;
+	}
+	:focus-visible {
+		outline: 3px solid var(--ring);
+		outline-offset: 2px;
+	}
+	::selection {
+		background: var(--color-accent-300);
+		color: oklch(0.2 0.03 50);
+	}
+	[hidden] {
+		display: none !important;
+	}
+	/* Kunci gulir halaman selama Modal (<dialog>) terbuka. */
+	html:has(dialog[open]) {
+		overflow: hidden;
+	}
+	summary {
+		list-style: none;
+	}
+	summary::-webkit-details-marker {
+		display: none;
+	}
+}
+
+@layer components {
+	/* Bingkai tebal: border tinta 2px + bayangan keras. */
+	.frame {
+		border: 2px solid var(--ink);
+		border-radius: 10px;
+		background: var(--surface);
+	}
+	.frame-hard {
+		box-shadow: var(--shadow-hard);
+	}
+	/* Label katalog: kapital kecil ber-tracking. */
+	.cat-label {
+		font-size: 0.72rem;
+		font-weight: 700;
+		letter-spacing: 0.14em;
+		text-transform: uppercase;
+		font-variant-numeric: tabular-nums;
+	}
+	.tnum {
+		font-variant-numeric: tabular-nums;
+	}
+	/* Tombol stiker: menekan ke bayangan saat diklik. */
+	.sticker {
+		border: 2px solid var(--ink);
+		box-shadow: var(--shadow-hard-sm);
+		transition:
+			transform 0.08s,
+			box-shadow 0.08s;
+	}
+	.sticker:hover {
+		transform: translate(-1px, -1px);
+		box-shadow: 3px 3px 0 0 var(--ink);
+	}
+	.sticker:active {
+		transform: translate(2px, 2px);
+		box-shadow: 0 0 0 0 var(--ink);
+	}
+	/* Grid 12 kolom terlihat. */
+	.cols-12 {
+		position: relative;
+	}
+	.cols-12::before {
+		content: '';
+		position: absolute;
+		inset: 0;
+		pointer-events: none;
+		background-image: repeating-linear-gradient(to right, var(--grid) 0 1px, transparent 1px calc(100% / 4));
+		border-right: 1px solid var(--grid);
+	}
+	@media (min-width: 768px) {
+		.cols-12::before {
+			background-image: repeating-linear-gradient(to right, var(--grid) 0 1px, transparent 1px calc(100% / 12));
+		}
+	}
+	/* Garis putus-putus penuntun harga. */
+	.leader {
+		flex: 1;
+		min-width: 1rem;
+		border-bottom: 2px dotted var(--ink);
+		opacity: 0.45;
+		transform: translateY(-0.28em);
+	}
+	/* Kertas bergaris pada kartu & catatan. */
+	.ruled {
+		background-image: repeating-linear-gradient(to bottom, transparent 0 1.6rem, var(--grid) 1.6rem calc(1.6rem + 1px));
+	}
+	.hand {
+		font-family: 'Segoe Print', 'Bradley Hand', 'Comic Sans MS', 'Marker Felt', cursive;
+		font-weight: 600;
+	}
+	.drop-cap::first-letter {
+		float: left;
+		font-family: var(--font-display);
+		font-size: 4.4rem;
+		line-height: 0.8;
+		padding: 0.3rem 0.6rem 0 0;
+		color: var(--primary);
+	}
+	.oldstyle {
+		font-variant-numeric: oldstyle-nums;
+	}
+	/* Foto ikut gelap saat tema gelap. */
+	.photo {
+		transition: filter 0.3s;
+	}
+	.dark .photo {
+		filter: brightness(0.8) saturate(0.92);
+	}
+}
+
+/* Disembunyikan sebentar saat bahasa tersimpan bukan bahasa bawaan (sampai i18n aktif). Ada pengaman: tetap tampil setelah 1,2 dtk. */
+html[data-i18n-pending] body {
+	visibility: hidden;
+	animation: sd-reveal 0s linear 1.2s forwards;
+}
+@keyframes sd-reveal {
+	to {
+		visibility: visible;
+	}
+}
+
+@keyframes belt {
+	from {
+		transform: translateY(0);
+	}
+	to {
+		transform: translateY(-50%);
+	}
+}
+@keyframes blink-dot {
+	50% {
+		opacity: 0.25;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
+}
